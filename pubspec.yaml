@@ -1,6 +1,7 @@
 name: another_7zip
 description: A pure Dart library for reading and extracting 7-Zip (.7z) archives in a random-access fashion without extracting the entire archive.
 version: 0.1.0
+homepage: https://github.com/CodeMinion/another_7zip
 
 environment:
   sdk: ^3.0.0
